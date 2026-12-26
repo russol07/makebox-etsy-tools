@@ -9,7 +9,9 @@ description: Show what the Etsy Offsite Ads fee does to the profit of an order a
 >
 > **Limits:** repeat a limit as the tool states it. Do not name, compare or suggest plans or prices.
 
-> **Works without sign-in.** Only reading a price or the payment account from the seller's own shop needs MakeBox. If the seller asks for that and MakeBox is not signed in, see [connection and limits](../../references/connection.md) and go on with the price they type.
+> **MakeBox not signed in?** If there are no MakeBox tools, only a sign-in tool, or a call fails with a sign-in error, still do the work from what the seller sent. Add one short note in the seller's language, outside the text they will paste: MakeBox is installed but not signed in, so prices of your live listings and your Etsy payments can't be read yet. In ChatGPT or Codex: Settings → Plugins → MCPs → `makebox` → Authenticate. Say it once. Other cases: [connection and limits](../../references/connection.md).
+>
+> **Signed in?** After the answer offer once to do the same for the seller's own listings.
 
 ## The rule
 

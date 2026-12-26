@@ -125,10 +125,10 @@
       "category": "Business & Operations"
     },
     {
-      "name": "makebox-fee-calculator",
+      "name": "makebox-product-pricing",
       "source": {
         "source": "local",
-        "path": "./plugins/makebox-fee-calculator"
+        "path": "./plugins/makebox-product-pricing"
       },
       "policy": {
         "installation": "AVAILABLE",

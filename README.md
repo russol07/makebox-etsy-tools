@@ -34,7 +34,7 @@ The first command adds this list and the third signs you in to MakeBox. Both are
 | Seasonal Planner for Etsy | Know when to prepare a season | `codex plugin add makebox-seasonal-planner@makebox-etsy-tools` |
 | Review Replies for Etsy | Polite answers to your reviews | `codex plugin add makebox-review-replies@makebox-etsy-tools` |
 | Sale & Profit Check for Etsy | See your profit before a sale | `codex plugin add makebox-sale-profit-check@makebox-etsy-tools` |
-| Fee Calculator for Etsy | Etsy fees and what you keep | `codex plugin add makebox-fee-calculator@makebox-etsy-tools` |
+| Product Pricing for Etsy | Set a price after Etsy fees | `codex plugin add makebox-product-pricing@makebox-etsy-tools` |
 
 ## Update or remove
 

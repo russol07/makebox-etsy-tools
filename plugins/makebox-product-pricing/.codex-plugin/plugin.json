@@ -1,0 +1,52 @@
+{
+  "name": "makebox-product-pricing",
+  "version": "0.1.0",
+  "description": "Price your Etsy products: see every Etsy fee for your country, what is left for you, and the price you need for the profit you want. Check free shipping and Offsite Ads, or connect your shop and use the prices of your own listings.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy pricing",
+    "etsy product pricing",
+    "how to price etsy products",
+    "etsy fee calculator",
+    "etsy fees",
+    "etsy profit calculator",
+    "etsy transaction fee",
+    "etsy pricing calculator",
+    "etsy offsite ads fee",
+    "how much does etsy take",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Product Pricing for Etsy",
+    "shortDescription": "Set a price after Etsy fees",
+    "longDescription": "Price your Etsy products: see every Etsy fee for your country, what is left for you, and the price you need for the profit you want. Check free shipping and Offsite Ads, or connect your shop and use the prices of your own listings.\n\nWhat you can do:\n- Calculate fees.\n- Find your price.\n- Check an Offsite Ads order.\n- Include shipping in the price.\n- Explain a bill.\n\nWhat it changes: Nothing. It only calculates.\n\nWhat you need: A MakeBox account with your Etsy shop connected, so the assistant can use the prices of your listings and your Etsy payments. Prices you type in the chat work before you connect. MakeBox has a free allowance and paid plans. Your account page shows your plan and limits: https://app.makebox.ai/account\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Calculate Etsy fees",
+      "Find a price for a target profit",
+      "Check Offsite Ads fees",
+      "Explain a bill"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "How much does Etsy take from a 30 dollar sale with 5 dollars shipping?",
+      "What price do I need to make 15 dollars profit on Etsy in the UK?",
+      "Is this order still profitable with the 15% Offsite Ads fee?"
+    ],
+    "brandColor": "#4338CA",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
