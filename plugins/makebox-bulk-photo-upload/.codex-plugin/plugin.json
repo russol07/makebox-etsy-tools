@@ -1,0 +1,50 @@
+{
+  "name": "makebox-bulk-photo-upload",
+  "version": "0.1.0",
+  "description": "Upload photos and videos from a folder to many Etsy listings. The assistant matches each file to the right listing, you check the match, then the files are added. Set the main photo and write alt text too.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy photo upload",
+    "bulk upload photos to etsy",
+    "etsy listing photos",
+    "etsy video upload",
+    "etsy listing video",
+    "etsy alt text",
+    "etsy bulk upload",
+    "etsy images",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Bulk Photo Upload for Etsy",
+    "shortDescription": "Match photos to many listings",
+    "longDescription": "Upload photos and videos from a folder to many Etsy listings. The assistant matches each file to the right listing, you check the match, then the files are added. Set the main photo and write alt text too.\n\nWhat you can do:\n- Match files to listings.\n- Add photos and videos.\n- Set the main photo and alt text.\n- Find photo gaps.\n- Photos for options.\n\nWhat it changes: Matching changes nothing. After you approve the list, the assistant adds the files to the listings you named, and buyers see them straight away on active listings. New photos go after the ones already there. The assistant replaces or removes existing photos and videos only if you ask for exactly that and approve it. Linking photos to options replaces the links that listing has now, so the assistant shows the full list first.\n\nWhat you need: A MakeBox account with your Etsy shop connected. To take files from your computer, use an app where the assistant can open a folder and reach the internet, such as Codex on your computer. Elsewhere, public https links to your own files work.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Match files to listings",
+      "Find listings with few photos",
+      "Write alt text",
+      "Prepare listing videos"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Upload the photos from this folder to my Etsy listings. Show me the match first.",
+      "Add this video to my walnut tray listing on Etsy.",
+      "Write alt text for the photos of this Etsy listing."
+    ],
+    "brandColor": "#D9480F",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

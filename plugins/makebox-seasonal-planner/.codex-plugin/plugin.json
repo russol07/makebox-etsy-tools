@@ -1,0 +1,50 @@
+{
+  "name": "makebox-seasonal-planner",
+  "version": "0.1.0",
+  "description": "Plan seasonal Etsy listings: see when to prepare for Christmas, Valentine's Day, Mother's Day, Halloween and other US holidays, which of your listings fit, and which tags to change before and after.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy seasonal calendar",
+    "etsy holiday planner",
+    "etsy christmas tags",
+    "etsy holiday listings",
+    "etsy seasonal tags",
+    "etsy valentines",
+    "etsy marketing calendar",
+    "etsy seller tools",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Seasonal Planner for Etsy",
+    "shortDescription": "Know when to prepare a season",
+    "longDescription": "Plan seasonal Etsy listings: see when to prepare for Christmas, Valentine's Day, Mother's Day, Halloween and other US holidays, which of your listings fit, and which tags to change before and after.\n\nWhat you can do:\n- See the calendar.\n- Plan tags for one season.\n- Clean up.\n- Find seasonal keywords.\n- Schedule the change.\n\nWhat it changes: The plan changes nothing. After you approve the tags of a listing, the assistant sends the new list of tags to that Etsy listing and reads it back. Other parts of the listing stay as they are. A scheduled change sends the whole copy saved in MakeBox at that time, after you approve the listings and the time. You can cancel it before then.\n\nWhat you need: The calendar works without an account. To see which of your listings fit, you need a MakeBox account with your Etsy shop connected. This is not available on every MakeBox account.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Show season dates",
+      "Find listings that fit",
+      "Plan holiday tags",
+      "Plan the clean-up"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Which season should I prepare my Etsy shop for now?",
+      "Which of my listings fit Mother's Day, and what tags should I change?",
+      "Christmas is over. Which Etsy listings still have Christmas tags?"
+    ],
+    "brandColor": "#B91C1C",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

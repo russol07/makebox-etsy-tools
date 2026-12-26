@@ -1,0 +1,50 @@
+{
+  "name": "makebox-review-replies",
+  "version": "0.1.0",
+  "description": "Write replies to Etsy reviews in your own voice. The assistant reads your recent reviews, drafts a polite answer for each one, helps with bad reviews, and shows what buyers praise or complain about most.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy review reply",
+    "reply to etsy reviews",
+    "etsy bad review",
+    "etsy reviews",
+    "etsy negative review response",
+    "etsy customer service",
+    "etsy feedback",
+    "etsy seller tools",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Review Replies for Etsy",
+    "shortDescription": "Polite answers to your reviews",
+    "longDescription": "Write replies to Etsy reviews in your own voice. The assistant reads your recent reviews, drafts a polite answer for each one, helps with bad reviews, and shows what buyers praise or complain about most.\n\nWhat you can do:\n- Draft replies.\n- Handle a bad review.\n- See patterns.\n- Follow up with buyers.\n- Improve the listing.\n\nWhat it changes: Writing a reply changes nothing on Etsy. Etsy does not let apps post review replies, so you copy the text and post it yourself in Shop Manager, under Reviews. If you ask the assistant to improve a listing based on its reviews, the new description is sent to Etsy only after you approve it. You send messages to buyers yourself.\n\nWhat you need: A pasted review is enough for a reply. To read your reviews, you need a MakeBox account with your Etsy shop connected.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Draft public replies",
+      "Help with bad reviews",
+      "Find patterns in reviews",
+      "Draft buyer follow-ups"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Draft replies to my latest Etsy reviews.",
+      "Help me answer this 2-star review: the mug arrived broken.",
+      "What do buyers complain about most in my Etsy reviews?"
+    ],
+    "brandColor": "#1E4E79",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

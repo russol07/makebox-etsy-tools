@@ -1,0 +1,50 @@
+{
+  "name": "makebox-sale-profit-check",
+  "version": "0.1.0",
+  "description": "Check your profit before you run an Etsy sale. Enter a discount and see what each listing earns after Etsy fees and your costs, which ones would lose money, and how far you can go.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy profit calculator",
+    "etsy sale",
+    "etsy discount",
+    "etsy profit margin",
+    "etsy sale planner",
+    "etsy pricing",
+    "etsy black friday sale",
+    "etsy seller tools",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Sale & Profit Check for Etsy",
+    "shortDescription": "See your profit before a sale",
+    "longDescription": "Check your profit before you run an Etsy sale. Enter a discount and see what each listing earns after Etsy fees and your costs, which ones would lose money, and how far you can go.\n\nWhat you can do:\n- Check a sale.\n- Find the limit.\n- See profit now.\n- Check a price change.\n- Choose sale dates.\n\nWhat it changes: The check changes nothing. If you ask, the assistant saves the cost of a product in MakeBox. It cannot start a sale: you set it up in Etsy Shop Manager, Marketing, Sales and discounts.\n\nWhat you need: Prices and costs typed in the chat are enough. To use your live listings and saved costs, you need a MakeBox account with your Etsy shop connected. Saved product costs are not available on every MakeBox account.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Check profit in a sale",
+      "Find a safe discount",
+      "Choose sale dates",
+      "Compare profit by listing"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "What happens to my profit if I run a 25% sale on Etsy?",
+      "How much can I discount this mug and still make 8 dollars?",
+      "Which of my Etsy listings make the least profit?"
+    ],
+    "brandColor": "#4D7C0F",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

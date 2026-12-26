@@ -1,0 +1,52 @@
+{
+  "name": "makebox-bulk-edit-listings",
+  "version": "0.1.0",
+  "description": "Bulk edit Etsy listings: change prices, add tags, set category, colour or occasion, and switch the shipping profile on many listings at once. See every listing before and after, schedule the change, and undo edits.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy bulk edit",
+    "bulk edit etsy listings",
+    "etsy price change",
+    "etsy bulk price",
+    "etsy tags",
+    "etsy shop management",
+    "edit etsy listings",
+    "etsy seller tools",
+    "etsy bulk attributes",
+    "schedule etsy changes",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Bulk Edit Listings for Etsy",
+    "shortDescription": "Change many listings at once",
+    "longDescription": "Bulk edit Etsy listings: change prices, add tags, set category, colour or occasion, and switch the shipping profile on many listings at once. See every listing before and after, schedule the change, and undo edits.\n\nWhat you can do:\n- Change prices.\n- Add tags or set materials.\n- Undo.\n- Set category and attributes.\n- Schedule a change.\n- Change the shipping profile.\n\nWhat it changes: The preview changes nothing. After you approve the list, the assistant saves the change in MakeBox and, if you agreed to that too, sends it to Etsy. Sending updates each listing from its saved MakeBox copy, including its text, category, parcel size and attributes, so the assistant first compares that copy with Etsy and leaves out listings that differ. Undo works in the same conversation: it restores the old values in MakeBox and sends them again after your yes. A scheduled change is sent at the time you approve and can be cancelled before then. A new shipping profile is set on each listing directly and is not part of undo; the assistant shows the old profiles so that you can go back.\n\nWhat you need: A MakeBox account with your Etsy shop connected. Without it the assistant can work out new prices or tags from a pasted list.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Preview price changes",
+      "Add or remove tags",
+      "Set attributes in bulk",
+      "Schedule and undo edits"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Raise prices by 10% on my mugs and candles. Show me before and after.",
+      "Add the tag handmade gift to every listing that has room.",
+      "Undo the last bulk price change."
+    ],
+    "brandColor": "#E3A008",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "makebox-keyword-research",
+  "version": "0.1.0",
+  "description": "Research Etsy keywords, tags and niches: find phrases for your product, compare estimated searches with competing listings on one map, see what top listings use, and save the good ones to your own keyword list.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy keyword research",
+    "etsy keywords",
+    "keyword research",
+    "etsy tags",
+    "etsy tag generator",
+    "etsy seo",
+    "low competition keywords",
+    "etsy search terms",
+    "etsy niche research",
+    "etsy product research",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Keyword Research for Etsy",
+    "shortDescription": "Find and compare Etsy keywords",
+    "longDescription": "Research Etsy keywords, tags and niches: find phrases for your product, compare estimated searches with competing listings on one map, see what top listings use, and save the good ones to your own keyword list.\n\nWhat you can do:\n- Find keywords.\n- Compare keywords.\n- Keep your own list.\n- Study a niche.\n- Learn from top listings.\n\nWhat it changes: Research changes nothing. When you ask, the assistant adds or removes phrases in your keyword list in MakeBox. This plugin does not change your Etsy listings.\n\nWhat you need: A MakeBox account gives the figures. The full niche report is not available on every MakeBox account. You do not need to connect an Etsy shop for keyword research. Without an account the assistant can suggest phrases by meaning, without figures.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Find buyer phrases",
+      "Compare searches and competition",
+      "Keep a keyword list",
+      "Read a niche"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Find Etsy keywords for a handmade ceramic mug. Less crowded ones, please.",
+      "Compare these tags and tell me which five to keep.",
+      "Save the good ones from this eRank export to my keyword list."
+    ],
+    "brandColor": "#1F63C6",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

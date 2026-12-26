@@ -1,0 +1,52 @@
+{
+  "name": "makebox-seo-optimize-listing",
+  "version": "0.1.0",
+  "description": "Optimize an Etsy listing for search: check its SEO, write a clear title and 13 tags from keyword data, improve the description, and set the right category and attributes. Do one listing or a whole group. You approve every change.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy seo",
+    "optimize etsy listing",
+    "etsy listing seo",
+    "etsy listing optimizer",
+    "etsy tags",
+    "etsy keywords",
+    "etsy title",
+    "etsy description",
+    "bulk etsy seo",
+    "etsy attributes",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "SEO Optimize Listing for Etsy",
+    "shortDescription": "Better titles and 13 tags",
+    "longDescription": "Optimize an Etsy listing for search: check its SEO, write a clear title and 13 tags from keyword data, improve the description, and set the right category and attributes. Do one listing or a whole group. You approve every change.\n\nWhat you can do:\n- Check a listing.\n- Write the title and 13 tags.\n- Improve the description.\n- Optimize many listings.\n- Set category and attributes.\n\nWhat it changes: Checks and drafts change nothing on Etsy. After you approve the exact text, the assistant can send the title, tags or description to that one Etsy listing and then reads it back. After a separate approval it can also change the category and attributes, or send a whole group.\n\nWhat you need: A pasted listing is enough for a check and a draft. Keyword data needs a MakeBox account. With an account, the assistant can also read an active listing by its Etsy link. Drafts, your listing list and any change need your Etsy shop connected in MakeBox.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Check listing SEO",
+      "Write titles and 13 tags",
+      "Improve descriptions",
+      "Suggest categories and attributes"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Check the SEO of this Etsy listing and tell me what to fix first.",
+      "Write a new title and 13 tags for this listing. Show the keyword data you used.",
+      "Rewrite this description for Etsy search. Keep every size and care detail."
+    ],
+    "brandColor": "#C2184B",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

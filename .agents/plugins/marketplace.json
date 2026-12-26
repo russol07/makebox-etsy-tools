@@ -1,0 +1,140 @@
+{
+  "name": "makebox-etsy-tools",
+  "interface": {
+    "displayName": "MakeBox tools for Etsy sellers"
+  },
+  "plugins": [
+    {
+      "name": "makebox-seo-optimize-listing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-seo-optimize-listing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-create-listing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-create-listing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-keyword-research",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-keyword-research"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-bulk-edit-listings",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-bulk-edit-listings"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-translate-listings",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-translate-listings"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-bulk-photo-upload",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-bulk-photo-upload"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-competitor-shop-tracker",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-competitor-shop-tracker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-seasonal-planner",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-seasonal-planner"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-review-replies",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-review-replies"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-sale-profit-check",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-sale-profit-check"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-fee-calculator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-fee-calculator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    }
+  ]
+}

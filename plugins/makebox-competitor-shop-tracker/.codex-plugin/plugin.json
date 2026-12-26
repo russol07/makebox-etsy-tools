@@ -1,0 +1,50 @@
+{
+  "name": "makebox-competitor-shop-tracker",
+  "version": "0.1.0",
+  "description": "Track competitor shops on Etsy: save shops to follow, see their public sales, reviews and listing counts, look at their most viewed listings, and find tags your own listing does not use yet.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy competitor analysis",
+    "etsy shop tracker",
+    "etsy competitor tracker",
+    "etsy shop analyzer",
+    "follow etsy shop",
+    "etsy competitors",
+    "etsy tags",
+    "etsy market research",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Competitor Tracker for Etsy",
+    "shortDescription": "Follow shops in your niche",
+    "longDescription": "Track competitor shops on Etsy: save shops to follow, see their public sales, reviews and listing counts, look at their most viewed listings, and find tags your own listing does not use yet.\n\nWhat you can do:\n- Follow shops.\n- Compare shops.\n- Find tag gaps.\n- See top shops.\n- Compare prices.\n- Study one listing.\n\nWhat it changes: Following a shop saves it to your list in MakeBox. The other shop is not told. This plugin does not change your Etsy listings.\n\nWhat you need: A MakeBox account. Following and comparing public shops works without connecting your own Etsy shop. Comparing tags with your listing needs your shop connected or your tags pasted in the chat.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Compare public shop figures",
+      "Follow shops",
+      "Find tag gaps",
+      "Compare prices"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Follow this Etsy shop for me and show how it compares with mine.",
+      "What are the most viewed listings in this Etsy shop?",
+      "Which tags do top listings for ceramic mug use that mine is missing?"
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
