@@ -1,0 +1,475 @@
+<!doctype html> <meta charset="utf-8" /><meta
+  name="viewport"
+  content="width=device-width,initial-scale=1"
+/><title>Orders to ship</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --a: #0b5c8a;
+    --bg: light-dark(#fff, #1c1c1b);
+    --ink: light-dark(#1a1917, #f2f1ee);
+    --mute: light-dark(#66635d, #b3b0a9);
+    --line: light-dark(#e3e0d9, #3b3a38);
+    --soft: light-dark(#f7f6f3, #282726);
+    --d: light-dark(#0b5c8a, #7cc4ee);
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    padding: 16px;
+    background: var(--bg);
+    color: var(--ink);
+    font:
+      15px/1.5 system-ui,
+      sans-serif;
+  }
+  main {
+    max-width: 760px;
+    margin: auto;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+  }
+  h1 {
+    font-size: 19px;
+    line-height: 1.3;
+    margin: 0 0 4px;
+  }
+  p {
+    margin: 0;
+  }
+  .m {
+    color: var(--mute);
+    font-size: 14px;
+  }
+  .r {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  button {
+    font:
+      600 15px system-ui,
+      sans-serif;
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+  }
+  button.go {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+  button[aria-pressed="true"] {
+    border-color: var(--d);
+    box-shadow: inset 0 0 0 1px var(--d);
+  }
+  button:focus-visible,
+  input:focus-visible {
+    outline: 3px solid var(--d);
+    outline-offset: 2px;
+  }
+  .t {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 4px 9px;
+    font-size: 14px;
+  }
+  .t b {
+    font-weight: 500;
+    color: var(--mute);
+    font-size: 12px;
+    margin-left: 6px;
+  }
+  textarea {
+    width: 100%;
+    min-height: 90px;
+    margin-top: 12px;
+    padding: 10px;
+    font:
+      14px/1.5 system-ui,
+      sans-serif;
+    color: inherit;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  select,
+  .i {
+    height: 44px;
+    max-width: 100%;
+    padding: 0 10px;
+    font: 15px system-ui;
+    color: var(--ink);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  select:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid var(--d);
+    outline-offset: 2px;
+  }
+  .c {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 12px;
+  }
+  .c.done {
+    opacity: 0.55;
+  }
+  .hd {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2px 12px;
+  }
+  .hd strong {
+    overflow-wrap: anywhere;
+  }
+  .late {
+    color: light-dark(#b42318, #ff9d92);
+    font-weight: 600;
+  }
+  .it {
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+  }
+  .it b {
+    font-variant-numeric: tabular-nums;
+  }
+  .pz {
+    display: block;
+    border-left: 3px solid var(--d);
+    background: var(--soft);
+    padding: 6px 10px;
+    margin-top: 4px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .nt {
+    margin-top: 8px;
+    font-size: 14px;
+  }
+  .tr {
+    display: grid;
+    grid-template-columns: 1fr 130px auto;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .tr .i {
+    width: 100%;
+  }
+  @media (max-width: 520px) {
+    .tr {
+      grid-template-columns: 1fr 1fr;
+    }
+    .tr .i:first-child {
+      grid-column: 1/-1;
+    }
+  }
+</style>
+<main>
+  <h1 id="h"></h1>
+  <p class="m" id="s"></p>
+  <div class="r" id="sw"></div>
+  <div id="ls"></div>
+  <div class="r" id="act"></div>
+  <p class="m" id="say" role="status" style="margin-top: 10px"></p>
+</main>
+<script>
+  {
+    const D = /*DATA*/ {
+      "today": "2026-12-26",
+      "orders": [
+        {
+          "id": 3100000001,
+          "buyer": "Anna",
+          "country": "United States",
+          "shipBy": "2026-12-24",
+          "items": [
+            {
+              "title": "Speckled Mug",
+              "options": "White, 12 oz",
+              "qty": 2,
+              "personal": "Mia & Ben"
+            }
+          ],
+          "note": "Please no plastic, it is a gift."
+        },
+        {
+          "id": 3100000002,
+          "buyer": "Tom",
+          "country": "Germany",
+          "shipBy": "2026-12-28",
+          "items": [
+            {
+              "title": "Speckled Mug",
+              "options": "White, 12 oz",
+              "qty": 1,
+              "personal": null
+            },
+            {
+              "title": "Terracotta Planter",
+              "options": "Small",
+              "qty": 1,
+              "personal": null
+            }
+          ],
+          "note": null
+        },
+        {
+          "id": 3100000003,
+          "buyer": "Lena",
+          "country": "Canada",
+          "shipBy": null,
+          "items": [
+            {
+              "title": "Terracotta Planter",
+              "options": "Small",
+              "qty": 3,
+              "personal": "LENA'S HERBS"
+            }
+          ],
+          "note": null
+        }
+      ],
+      "labels": {
+        "note": "Nothing is sent to Etsy or to a buyer until you confirm in the chat.",
+        "sent": "Your choice is in the message box. Send it to continue.",
+        "copied": "Copied.",
+        "copyThis": "Copy this text into the chat.",
+        "heading": "Orders to ship",
+        "orders": "orders",
+        "pieces": "pieces",
+        "late": "past the ship-by date",
+        "byOrder": "By order",
+        "byProduct": "By product",
+        "shipBy": "Ship by",
+        "noDate": "No ship-by date",
+        "none": "No personalization text",
+        "pers": "Personalization",
+        "track": "Tracking number",
+        "carrier": "Carrier",
+        "packed": "Packed",
+        "unpack": "Not packed",
+        "copyList": "Copy packing list",
+        "use": "Check these tracking numbers",
+        "empty": "Enter at least one tracking number.",
+        "noCarrier": "Enter the carrier for each number.",
+        "note0": "",
+        "buyerNote": "Note from the buyer"
+      }
+    } /*END*/;
+    const $ = (s) => document.querySelector(s),
+      el = (t, c, x) => {
+        const e = document.createElement(t);
+        if (c) e.className = c;
+        if (x != null) e.textContent = x;
+        return e;
+      },
+      n = (v) => (v == null ? "–" : Number(v).toLocaleString());
+    const send = async (t, only) => {
+      const s = $("#say");
+      if (!only && typeof sendPrompt === "function") {
+        sendPrompt(t);
+        s.textContent = D.labels.sent;
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(t);
+        s.textContent = D.labels.copied;
+      } catch {
+        let a = $("#cp");
+        if (!a) {
+          a = el("textarea");
+          a.id = "cp";
+          a.setAttribute("aria-label", D.labels.copyThis);
+          s.after(a);
+        }
+        a.value = t;
+        a.select();
+        s.textContent = D.labels.copyThis;
+      }
+    };
+    const btn = (x, f, go) => {
+      const b = el("button", go ? "go" : "", x);
+      b.type = "button";
+      b.onclick = f;
+      return b;
+    };
+    const L = D.labels,
+      O = D.orders.map((o) => ({ ...o, done: false, code: "", car: "" }));
+    let v = "o";
+    const day = (s) =>
+        new Intl.DateTimeFormat(navigator.language, {
+          day: "numeric",
+          month: "short",
+          timeZone: "UTC"
+        }).format(Date.parse(s + "T00:00:00Z")),
+      late = (o) => o.shipBy && o.shipBy < D.today,
+      q = O.reduce((a, o) => a + o.items.reduce((x, i) => x + i.qty, 0), 0),
+      nl = O.filter(late).length;
+    O.sort((a, b) => ((a.shipBy || "9") < (b.shipBy || "9") ? -1 : 1));
+    $("#h").textContent = L.heading;
+    $("#s").textContent = [O.length + " " + L.orders, q + " " + L.pieces, nl ? nl + " " + L.late : ""]
+      .filter(Boolean)
+      .join(" · ");
+    const pz = (t) => el("span", "pz", t),
+      name = (i) => i.title + (i.options ? " (" + i.options + ")" : "");
+    function groups() {
+      const g = new Map();
+      O.forEach((o) =>
+        o.items.forEach((i) => {
+          const k = name(i);
+          if (!g.has(k)) g.set(k, { q: 0, p: [] });
+          const x = g.get(k);
+          x.q += i.qty;
+          x.p.push([o, i]);
+        })
+      );
+      return g;
+    }
+    function draw() {
+      $("#sw").replaceChildren(
+        ...[
+          ["o", L.byOrder],
+          ["p", L.byProduct]
+        ].map(([k, t]) => {
+          const b = btn(t, () => {
+            v = k;
+            draw();
+          });
+          b.setAttribute("aria-pressed", v === k);
+          return b;
+        })
+      );
+      if (v === "p") {
+        $("#ls").replaceChildren(
+          ...[...groups()].map(([k, g]) => {
+            const c = el("section", "c"),
+              h = el("div", "hd");
+            h.append(el("strong", "", k), el("strong", "", "× " + g.q));
+            c.append(h);
+            g.p.forEach(([o, i]) => {
+              const d = el("div", "it");
+              d.append(el("span", "m", "#" + o.id + " · × " + i.qty));
+              d.append(i.personal ? pz(i.personal) : el("div", "m", L.none));
+              c.append(d);
+            });
+            return c;
+          })
+        );
+        return;
+      }
+      $("#ls").replaceChildren(
+        ...O.map((o) => {
+          const c = el("section", "c" + (o.done ? " done" : "")),
+            h = el("div", "hd"),
+            t = el("div", "tr");
+          h.append(
+            el("strong", "", o.buyer + " · " + o.country),
+            el("span", late(o) ? "late" : "m", o.shipBy ? L.shipBy + " " + day(o.shipBy) : L.noDate)
+          );
+          c.append(h, el("div", "m", "#" + o.id));
+          o.items.forEach((i) => {
+            const d = el("div", "it");
+            d.append(el("b", "", i.qty + " × "), name(i));
+            if (i.personal) d.append(pz(i.personal));
+            c.append(d);
+          });
+          if (o.note) c.append(el("p", "nt", L.buyerNote + ": " + o.note));
+          const f = (k, l) => {
+            const i = el("input", "i");
+            i.type = "text";
+            i.placeholder = l;
+            i.setAttribute("aria-label", l + " #" + o.id);
+            i.value = o[k];
+            i.oninput = () => (o[k] = i.value);
+            return i;
+          };
+          t.append(
+            f("code", L.track),
+            f("car", L.carrier),
+            btn(o.done ? L.unpack : L.packed, () => {
+              o.done = !o.done;
+              draw();
+            })
+          );
+          c.append(t);
+          return c;
+        })
+      );
+    }
+    draw();
+    const list = () =>
+      v === "p"
+        ? [...groups()]
+            .map(
+              ([k, g]) =>
+                g.q +
+                " × " +
+                k +
+                "\n" +
+                g.p
+                  .map(
+                    ([o, i]) =>
+                      "   #" +
+                      o.id +
+                      "  × " +
+                      i.qty +
+                      (i.personal ? "\n      " + L.pers + ": " + i.personal : "")
+                  )
+                  .join("\n")
+            )
+            .join("\n\n")
+        : O.map(
+            (o) =>
+              "#" +
+              o.id +
+              "  " +
+              o.buyer +
+              ", " +
+              o.country +
+              "  " +
+              (o.shipBy ? L.shipBy + " " + day(o.shipBy) : L.noDate) +
+              "\n" +
+              o.items
+                .map(
+                  (i) =>
+                    "   " +
+                    i.qty +
+                    " × " +
+                    name(i) +
+                    (i.personal ? "\n      " + L.pers + ": " + i.personal : "")
+                )
+                .join("\n") +
+              (o.note ? "\n   " + L.buyerNote + ": " + o.note : "")
+          ).join("\n\n");
+    $("#act").append(
+      btn(
+        L.use,
+        () => {
+          const x = O.filter((o) => o.code.trim());
+          if (!x.length) return ($("#say").textContent = L.empty);
+          if (x.some((o) => !o.car.trim())) return ($("#say").textContent = L.noCarrier);
+          send(
+            L.use + ":\n" + x.map((o) => "#" + o.id + ": " + o.car.trim() + " " + o.code.trim()).join("\n")
+          );
+        },
+        1
+      ),
+      btn(L.copyList, () => send(list(), 1))
+    );
+    $("#say").textContent = D.labels.note;
+  }
+</script>

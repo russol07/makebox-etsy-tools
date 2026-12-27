@@ -135,6 +135,42 @@
         "authentication": "ON_USE"
       },
       "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-order-management",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-order-management"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-variations-personalization",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-variations-personalization"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
+    },
+    {
+      "name": "makebox-print-on-demand-listings",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makebox-print-on-demand-listings"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Business & Operations"
     }
   ]
 }

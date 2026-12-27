@@ -1,0 +1,51 @@
+{
+  "name": "makebox-variations-personalization",
+  "version": "0.1.0",
+  "description": "Set up Etsy variations and personalization: sizes, colours and styles with a price and stock for each combination, plus text, dropdown and photo upload fields for buyers. See the full grid before anything goes to your listing.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy variations",
+    "etsy listing variations",
+    "etsy personalization",
+    "add variations etsy",
+    "etsy variation prices",
+    "etsy custom options",
+    "etsy size chart",
+    "etsy variation photos",
+    "etsy inventory",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Variations & Personalization for Etsy",
+    "shortDescription": "Options, prices and stock",
+    "longDescription": "Set up Etsy variations and personalization: sizes, colours and styles with a price and stock for each combination, plus text, dropdown and photo upload fields for buyers. See the full grid before anything goes to your listing.\n\nWhat you can do:\n- Add variations.\n- Change prices and stock.\n- Add personalization.\n- Plan the options.\n- Link photos.\n- Check a listing.\n\nWhat it changes: Nothing until you approve the full grid or the full set of fields. Then the assistant saves it to that listing on Etsy. On an active listing buyers see it at once. Prices and stock of the options are replaced as a whole, so the assistant reads what is there first and carries it over.\n\nWhat you need: A MakeBox account with your Etsy shop connected, and a listing that already exists as a draft or live. Without it the assistant can still plan the options and give you a table to type in on Etsy.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Add variations",
+      "Change option prices and stock",
+      "Add personalization fields",
+      "Check options"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Add sizes S, M and L to my Etsy listing, with a higher price for L.",
+      "Set the stock of all black options to 5.",
+      "Add a personalization field for a name of up to 12 letters."
+    ],
+    "brandColor": "#BE185D",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

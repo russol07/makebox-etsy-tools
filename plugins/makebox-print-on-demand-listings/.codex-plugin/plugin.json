@@ -1,0 +1,51 @@
+{
+  "name": "makebox-print-on-demand-listings",
+  "version": "0.1.0",
+  "description": "Write Etsy titles, 13 tags and descriptions for print on demand products. Works with your Printify shop: the assistant reads the product, researches keywords, writes the text and, after you approve it, saves it back to the product in Printify.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "print on demand etsy",
+    "printify etsy",
+    "etsy pod listings",
+    "etsy t-shirt listing",
+    "print on demand listing",
+    "pod etsy seo",
+    "etsy mug listing",
+    "printify listing description",
+    "etsy pod keywords",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Print on Demand Listings for Etsy",
+    "shortDescription": "Texts for Printify products",
+    "longDescription": "Write Etsy titles, 13 tags and descriptions for print on demand products. Works with your Printify shop: the assistant reads the product, researches keywords, writes the text and, after you approve it, saves it back to the product in Printify.\n\nWhat you can do:\n- Write one listing.\n- Write a whole group.\n- Check your products.\n- Find design keywords.\n- Check a design first.\n\nWhat it changes: After you approve the exact before and after, the assistant writes the title, description and 13 tags to the product in your Printify shop. It does not change prices, variants, photos or print files, and it publishes nothing to Etsy. You publish the product from Printify.\n\nWhat you need: You can paste product text and get a listing without an account. To read and update your products, you need a MakeBox account with Printify connected there, in Connections.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Write titles, tags and descriptions",
+      "Find products with standard text",
+      "Find keywords",
+      "Check design rights"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Write an Etsy title, tags and description for my newest Printify T-shirt.",
+      "Which of my Printify products still have the standard text?",
+      "Write listings for these 10 print on demand mugs."
+    ],
+    "brandColor": "#6D28D9",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

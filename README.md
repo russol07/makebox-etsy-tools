@@ -35,6 +35,9 @@ The first command adds this list and the third signs you in to MakeBox. Both are
 | Review Replies for Etsy | Polite answers to your reviews | `codex plugin add makebox-review-replies@makebox-etsy-tools` |
 | Sale & Profit Check for Etsy | See your profit before a sale | `codex plugin add makebox-sale-profit-check@makebox-etsy-tools` |
 | Product Pricing for Etsy | Set a price after Etsy fees | `codex plugin add makebox-product-pricing@makebox-etsy-tools` |
+| Order Management for Etsy | Ship orders on time | `codex plugin add makebox-order-management@makebox-etsy-tools` |
+| Variations & Personalization for Etsy | Options, prices and stock | `codex plugin add makebox-variations-personalization@makebox-etsy-tools` |
+| Print on Demand Listings for Etsy | Texts for Printify products | `codex plugin add makebox-print-on-demand-listings@makebox-etsy-tools` |
 
 ## Update or remove
 

@@ -1,0 +1,51 @@
+{
+  "name": "makebox-order-management",
+  "version": "0.1.0",
+  "description": "Manage Etsy orders in chat: see what to ship first, make a packing list, check personalization before you make the item, add tracking numbers, and answer \"where is my order\". You approve every tracking number before it is sent.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "support@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "keywords": [
+    "etsy order management",
+    "etsy orders",
+    "etsy packing list",
+    "etsy order tracking",
+    "add tracking number etsy",
+    "etsy shipping",
+    "etsy personalization orders",
+    "etsy fulfillment",
+    "etsy order tracker",
+    "makebox"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Order Management for Etsy",
+    "shortDescription": "Ship orders on time",
+    "longDescription": "Manage Etsy orders in chat: see what to ship first, make a packing list, check personalization before you make the item, add tracking numbers, and answer \"where is my order\". You approve every tracking number before it is sent.\n\nWhat you can do:\n- See what to ship.\n- Make a packing list.\n- Check personalization.\n- Add tracking.\n- Answer \"where is my order\".\n- Sum up a month.\n\nWhat it changes: Reading and lists change nothing. After you approve an order and its number, the assistant can add the tracking number or mark the order as shipped on Etsy. Etsy then emails the buyer, and that cannot be taken back. This plugin does not send messages to buyers, buy shipping labels, cancel orders or give refunds.\n\nWhat you need: A MakeBox account with your Etsy shop connected. Without it the assistant can still sort an order list that you paste or export from Etsy.\n\nSign in once. In ChatGPT or Codex: Settings → Plugins → MCPs → makebox → Authenticate.\n\nThe term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.",
+    "developerName": "MakeBox AI",
+    "category": "Business & Operations",
+    "capabilities": [
+      "See orders to ship",
+      "Make a packing list",
+      "Check personalization",
+      "Add tracking numbers"
+    ],
+    "websiteURL": "https://makebox.ai/etsy-mcp",
+    "supportURL": "https://makebox.ai/contact",
+    "privacyPolicyURL": "https://makebox.ai/privacy",
+    "termsOfServiceURL": "https://makebox.ai/terms",
+    "defaultPrompt": [
+      "Which Etsy orders do I need to ship first?",
+      "Make a packing list for my open Etsy orders, grouped by product.",
+      "Check the personalization in my open orders before I start engraving."
+    ],
+    "brandColor": "#0B5C8A",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
